@@ -1,4 +1,4 @@
-# Conosci Desio (wiki)
+# Conosci Desio
 
 Se hai bisogno di informazioni su come usare questo spazio puoi accedere alla pagina delle [FAQ](faq).
 
